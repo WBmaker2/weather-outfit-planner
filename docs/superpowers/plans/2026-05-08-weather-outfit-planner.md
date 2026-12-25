@@ -12,7 +12,7 @@
 
 ## Current Workspace Notes
 
-- Workspace: `/Users/kimhongnyeon/Dev/codex/weather-outfit-planner`
+- Workspace: `~/Dev/codex/weather-outfit-planner`
 - Current state: implementation completed. This plan is preserved as the initial execution plan and should not be used as the live source of truth for reimplementation.
 - Final source of truth after execution: current committed source files, tests, and `README.md`.
 - Post-review fixes changed several details from this original plan: modal overlay/focus behavior, item-specific reason feedback, natural Korean status messages, e2e current-source verification, and favicon/browser QA hygiene.
@@ -49,7 +49,7 @@ The first version should be a complete classroom activity, not a landing page.
 Create this structure:
 
 ```text
-/Users/kimhongnyeon/Dev/codex/weather-outfit-planner
+~/Dev/codex/weather-outfit-planner
 ├── README.md
 ├── index.html
 ├── package.json
